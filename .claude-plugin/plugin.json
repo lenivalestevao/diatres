@@ -1,0 +1,14 @@
+{
+  "name": "diatres",
+  "displayName": "Dia Três",
+  "version": "0.1.0",
+  "description": "From working code to running in production: release-readiness score, CI pipeline, versioned releases with changelog, deploy runbook and rollback plan. pt-BR and English.",
+  "author": {
+    "name": "Leni Junior",
+    "url": "https://github.com/lenivalestevao"
+  },
+  "homepage": "https://github.com/lenivalestevao/diatres",
+  "repository": "https://github.com/lenivalestevao/diatres",
+  "license": "MIT",
+  "keywords": ["ci-cd", "github-actions", "release", "changelog", "semver", "deploy", "rollback", "devops", "pt-br"]
+}
