@@ -1,0 +1,14 @@
+{
+  "name": "diatres",
+  "description": "Dia Três: ship the project to production safely - CI, release, deploy and rollback.",
+  "owner": {
+    "name": "Leni Junior"
+  },
+  "plugins": [
+    {
+      "name": "diatres",
+      "source": "./",
+      "description": "Release-readiness check, CI generator, semver release with changelog, deploy runbook and rollback plan. pt-BR and English."
+    }
+  ]
+}
